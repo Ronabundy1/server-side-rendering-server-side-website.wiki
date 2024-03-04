@@ -1,11 +1,12 @@
 # # Briefing
 
-mensen een beter leven geven in de omgeving,functie meegeven aan de buurt en omgeving
+mensen een beter leven geven in de omgeving, functie meegeven aan de buurt en omgeving
 
 **Opdrachtomschrijving:**
 hoe brengen we vraag en aanbod bij elkaar met mensen die niet veel kennis hebben met apparaten deze informatie kunnen vinden en gebruiken.
 
 **Wie gaat de website gebruiken:**
+Iedereen , voornamelijk personen in de omgeving
 
 **Waarom hebben we dit nodig**
 
@@ -27,6 +28,7 @@ Je eigen creatief tijd kun je aanbrengen in je project en eigen naam voor de web
 hoef niet perse aan de huisstijl te houden
 
 locatie:
+kinkerstraat
 
 moment opname 
 Donderdag 10 uur ochtend
@@ -39,5 +41,7 @@ About
 Contact
 Q&A
 
+Detailpagina.= opdracht en aanmelden
+Wireflow
 
 
