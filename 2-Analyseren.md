@@ -30,3 +30,14 @@ locatie:
 
 moment opname 
 Donderdag 10 uur ochtend
+
+Sidemap
+
+**Home** vraag en aanbod klink= detailpagina
+Formulier, Aanmelden
+About
+Contact
+Q&A
+
+
+
