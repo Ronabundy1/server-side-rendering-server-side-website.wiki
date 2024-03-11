@@ -41,7 +41,7 @@ Ik heb niet zo vaak met json gewerkt en heb daarom aantekeningen gemaakt wat de 
 * De **'/about' pagina:** Laat informatie zien over de website.
 * De **'/contact' pagina:** Laat contactinformatie zien.
 * De **'/aanmelden' pagina:** Laat een aanmeldformulier zien.
-* Het **'fetch'** stukje haalt informatie op van https://fdnd-agency.directus.app/items/dh_services en laat die zien op de '/vraagenaanbod' pagina.
+* Het **'fetch'** stukje haalt informatie op van https://fdnd-agency.directus.app/items/dh_services en laat die dan zien op de '/vraagenaanbod' pagina.
 
  app.get() = url route bepalen
 response.render() rendert een weergave en stuurt deze terug als een reactie.
