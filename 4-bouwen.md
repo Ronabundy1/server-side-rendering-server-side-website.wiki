@@ -45,3 +45,5 @@ Ik heb niet zo vaak met json gewerkt en heb daarom aantekeningen gemaakt wat de 
 
  app.get() = url route bepalen
 response.render() rendert een weergave en stuurt deze terug als een reactie.
+
+Verder moet ik de alle data op mijn vraagaanbod pagina kunnen laten weergeven door gebruik te maken van een loop heb ik nog niet af gekregen
