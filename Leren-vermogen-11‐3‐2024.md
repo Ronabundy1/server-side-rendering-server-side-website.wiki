@@ -10,7 +10,7 @@
 **npm start en ctrl c**
 
 1. *  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen. - 1/3 punten
-**door wijzigen je aanbrengt in je node server** 
+**door wijzigen die ik aanbrengt in mijn node server** 
 
 1. *  Ik heb een strategie voor debuggen in Node.js. - 1/3 punten (beginnend begrip)
 **niet echt heb wel tips gekregen om gebruik te maken van console.log.() render.log()**
