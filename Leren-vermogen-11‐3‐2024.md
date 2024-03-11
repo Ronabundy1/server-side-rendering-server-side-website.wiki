@@ -1,0 +1,11 @@
+1. *  Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt. - 3/5 punten (redelijk begrip)
+1. *  Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt. - 2/3 punten (redelijk begrip)
+1. *  Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js. - 3/3 punten (goed begrip)
+1. *  Ik kan met commando’s in de terminal een Node.js project stoppen en starten. - 3/3 punten (goed begrip)
+1. *  Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen. - 1/3 punten 
+1. *  Ik heb een strategie voor debuggen in Node.js. - 1/3 punten (beginnend begrip)
+1. *  Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen. - 2/3 punten (redelijk begrip)
+1. *  Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken. - 2/3 punten (beginnend begrip) nog hulp nodig van anderen om zelf een route te maken
+1. *  Ik weet wat request en response argumenten zijn in een functie voor het laden van data. - 2/3 punten (beginnend begrip)
+1. *  Ik heb gebruik gemaakt van een request parameter om specifieke data te laden. - 2/3 punten (beginnend begrip)
+1. * •Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file. - 0
