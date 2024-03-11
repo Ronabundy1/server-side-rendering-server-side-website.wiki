@@ -1,6 +1,6 @@
-**Hoe Gaan We ik Doen?**
+**Week 1**
 
-We hebben een UML-diagram gemaakt om te laten zien hoe de website eruit gaat zien en hoe mensen ermee kunnen werken. Dit helpt mij om te bepalen welke urls we gaan maken. Ook hebben we een mogelijke wireflow gemaakt om te laten zien hoe mensen door de website kunnen navigeren.
+iedereen met de dezelfde opdrachtgever samen hebben een UML-diagram gemaakt om te laten zien hoe de website eruit gaat zien en hoe mensen ermee kunnen werken. Dit helpt mij om te bepalen welke urls we gaan maken. Ook hebben we een mogelijke wireflow gemaakt om te laten zien hoe mensen door de website kunnen navigeren.
 
 **UML Diagram:**
 
