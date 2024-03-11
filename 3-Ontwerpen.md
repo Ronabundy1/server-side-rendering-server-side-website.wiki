@@ -10,4 +10,4 @@ wireflow:
 
 uiteindelijk heb ik een vraag en aanbod design gebouwd met figma:
 
-https://www.figma.com/file/v7qQ4xT2mkRCyrUrY3wLvm/Simple-Style-Guide-%7C-Typography%2C-Color-%26-Shadow-(Community)?type=design&node-id=0-1&mode=design&t=HUbzn2COUpLZgDYT-0
+https://www.figma.com/file/v7qQ4xT2mkRCyrUrY3wLvm/hallen-design?type=design&node-id=0-1&mode=design&t=kqGGjvObzzzZS2bB-0
