@@ -1,7 +1,7 @@
 1. *  Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt. - 3/3 punten (redelijk begrip)
 **met node maak je server side websites**
 
-1. *  Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt. - 1/3 punten (redelijk begrip)
+1. *  Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt. - 1/3 punten (beginnend begrip)
 
 1. *  Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js. - 3/3 punten (goed begrip)
 **met gebruik van /npm install**
@@ -31,11 +31,19 @@ een route maak je aan met
 });
 ```
 
-1. *  Ik weet wat request en response argumenten zijn in een functie voor het laden van data. - 1/3 punten (beginnend begrip)
+1. *  Ik weet wat request en response argumenten zijn in een functie voor het laden van data. - 1/3 punten (beginnend begrip)'
+
 Ik weet dat je post , Get moet gebruiken maar hoe doet precies moet kan ik zelf niet
 
-1. *  Ik heb gebruik gemaakt van een request parameter om specifieke data te laden. - 1/3 punten (beginnend begrip)
+1. *  Ik heb gebruik gemaakt van een request parameter om specifieke data te laden. - 2/3 punten (beginnend begrip)
 
 
 1. * •Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file. - 1
+
+door statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript
+
+```//** Gebruik de map 'public' voor statische resources, zoals stylesheets, afbeeldingen en client-side JavaScript**
+app.use(express.static('public')
+```
+
 
