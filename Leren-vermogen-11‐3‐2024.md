@@ -15,8 +15,10 @@
 1. *  Ik heb een strategie voor debuggen in Node.js. - 1/3 punten (beginnend begrip)
 **niet echt heb wel tips gekregen om gebruik te maken van console.log.() render.log()**
 
-1. *  Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen. - 1/3 punten (beginnend) als ik bijvoorbeeld aan me moeder zou uitleggen dat gaat het mis 
+1. *  Ik kan uitleggen wat Express.js doet en waarom het nodig is om met Node.js een website te bouwen. - 1/3 punten (beginnend) 
+met express.js kun je statische websites maken met daarin data, het verwijzen van routes(url) 
 
+**als iemand mij dit aan me zou vragen had ik wat nodig om de vraag te kunnen beantwoorden**
 
 1. *  Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken. - 2/3 punten (beginnend begrip) nog hulp nodig van anderen om zelf een route te maken
 
@@ -35,4 +37,5 @@ Ik weet dat je post , Get moet gebruiken maar hoe doet precies moet kan ik zelf 
 1. *  Ik heb gebruik gemaakt van een request parameter om specifieke data te laden. - 1/3 punten (beginnend begrip)
 
 
-1. * •Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file. - 0
+1. * •Ik kan uitleggen waarom de instelling express.urlencoded toegevoegd moet worden in het server.js file. - 1
+
