@@ -23,10 +23,5 @@ We hebben een UML-diagram gemaakt om te laten zien hoe de website eruit gaat zie
 ![8b6f1550-97bc-44c7-bcc1-4c970f017b1c](https://github.com/Ronabundy1/server-side-rendering-server-side-website/assets/118179932/5ff3c082-ef24-4f20-be48-ad3ed45dea4c)
 
 
-**Afsluiting**
 
-Deze bijeenkomst was een goede start voor ons project. We hebben duidelijke plannen gemaakt en we gaan nu verder met het maken van de website. We hopen dat deze website mensen uit Amsterdam West zal helpen om meer met elkaar in contact te komen en samen leuke dingen te doen in de buurt.
-
-
-*Einde verslag*
 
