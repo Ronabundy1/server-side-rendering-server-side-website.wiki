@@ -17,9 +17,7 @@ We hebben gesproken met Sophie en myrna van de hallen. zij vertelde ons dat ze a
 
 De bedoeling voor deze 2 weken eerst een platform de bouwen met de vraag en aanbod van mensen en dat 14 maart te presenteren tijdens de meeting weer met de hallen
 
-Schetsen:
 
-Figma design
 
 
 
