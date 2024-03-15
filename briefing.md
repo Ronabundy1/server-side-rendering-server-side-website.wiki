@@ -7,7 +7,7 @@
  De website moet makkelijk te gebruiken zijn. Je moet kunnen zoeken naar dingen die je interessant vindt en zelf ook dingen kunnen plaatsen. Voor gebruik moet je jezelf aanmelden, zodat we weten wie je bent.
 
 ## Inhoud en database
- We hebben een lijst met ongeveer 10 goede ideeën voor de website. Deze willen we op de website zetten, samen met andere activiteiten en diensten die mensen willen aanbieden. We bewaren deze informatie in een database
+ We hebben een lijst met ongeveer 200 iniatiefen voor de website. Deze willen we op de website zetten, samen met andere activiteiten en diensten die mensen willen aanbieden. We bewaren deze informatie in een database
 
 ## Gebruikerservaring en ontwerp
  De website moet er goed uitzien en makkelijk te gebruiken zijn, zoals een simpel boodschappenlijstje. We houden van websites die er overzichtelijk uitzien en waar je snel kunt vinden wat je zoekt.
