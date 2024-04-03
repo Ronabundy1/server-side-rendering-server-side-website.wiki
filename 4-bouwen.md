@@ -1,4 +1,4 @@
-Week 1 
+**Week 1 **
 
 Tijdens de workshop van krijn heb ik een begin gemaakt met het vast stellen van mijn routes met behulp van mijn uml diagram:
 
